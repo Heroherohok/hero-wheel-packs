@@ -1,0 +1,13 @@
+{
+ "packs": [
+  {
+   "id": "hok",
+   "name": "Honor of Kings",
+   "version": "1.0.0",
+   "size": 3237637,
+   "sha256": "caadd3871f29f4fa01531a6878bbf060500beba4bb481077479462cfb63fa511",
+   "heroes": 120,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.0.0/pack-hok-1.0.0.zip"
+  }
+ ]
+}
