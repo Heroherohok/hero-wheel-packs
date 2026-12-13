@@ -8,6 +8,24 @@
    "sha256": "caadd3871f29f4fa01531a6878bbf060500beba4bb481077479462cfb63fa511",
    "heroes": 120,
    "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.0.0/pack-hok-1.0.0.zip"
+  },
+  {
+   "id": "lol",
+   "name": "League of Legends",
+   "version": "1.0.0",
+   "size": 4850463,
+   "sha256": "ca665844d02adfb0630c2cedb5815c7ae9e235420afe86bfbaf17e004bb81997",
+   "heroes": 173,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-lol-1.0.0/pack-lol-1.0.0.zip"
+  },
+  {
+   "id": "mlbb",
+   "name": "Mobile Legends: Bang Bang",
+   "version": "1.0.0",
+   "size": 5637584,
+   "sha256": "725c13b41467a5e2658448ba6687f58a3a79b9ea46cc9943753b7b8a7c46d280",
+   "heroes": 133,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-mlbb-1.0.0/pack-mlbb-1.0.0.zip"
   }
  ]
 }
