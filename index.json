@@ -12,11 +12,11 @@
   {
    "id": "lol",
    "name": "League of Legends",
-   "version": "1.0.0",
-   "size": 4850463,
-   "sha256": "ca665844d02adfb0630c2cedb5815c7ae9e235420afe86bfbaf17e004bb81997",
-   "heroes": 173,
-   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-lol-1.0.0/pack-lol-1.0.0.zip"
+   "version": "1.1.0",
+   "size": 4898798,
+   "sha256": "960931aa9dbf3160a1aa1555069ae18cdc0587eb0fd662024172f42a0bb1bbb5",
+   "heroes": 174,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-lol-1.1.0/pack-lol-1.1.0.zip"
   },
   {
    "id": "mlbb",
