@@ -3,29 +3,29 @@
   {
    "id": "hok",
    "name": "Honor of Kings",
-   "version": "1.0.0",
-   "size": 3237637,
-   "sha256": "caadd3871f29f4fa01531a6878bbf060500beba4bb481077479462cfb63fa511",
+   "version": "1.1.0",
+   "size": 3245087,
+   "sha256": "ce9b6b1734e1dc263133d4173b2ad67d972aaa43fcf4e58f0be8a4ce3dbec533",
    "heroes": 120,
-   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.0.0/pack-hok-1.0.0.zip"
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.1.0/pack-hok-1.1.0.zip"
   },
   {
    "id": "lol",
    "name": "League of Legends",
-   "version": "1.1.0",
-   "size": 4898798,
-   "sha256": "960931aa9dbf3160a1aa1555069ae18cdc0587eb0fd662024172f42a0bb1bbb5",
+   "version": "1.2.0",
+   "size": 4909969,
+   "sha256": "2e2ec21332655859ec9b99254a1224b0b53e8f67ee674cb813e50ebde965a0e9",
    "heroes": 174,
-   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-lol-1.1.0/pack-lol-1.1.0.zip"
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-lol-1.2.0/pack-lol-1.2.0.zip"
   },
   {
    "id": "mlbb",
    "name": "Mobile Legends: Bang Bang",
-   "version": "1.0.0",
-   "size": 5637584,
-   "sha256": "725c13b41467a5e2658448ba6687f58a3a79b9ea46cc9943753b7b8a7c46d280",
-   "heroes": 133,
-   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-mlbb-1.0.0/pack-mlbb-1.0.0.zip"
+   "version": "1.1.0",
+   "size": 5697787,
+   "sha256": "7d68e16eb8d6faa987d3c2563c7e9667ce048dd92c8872036e058f5d99b9d099",
+   "heroes": 134,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-mlbb-1.1.0/pack-mlbb-1.1.0.zip"
   }
  ]
 }
