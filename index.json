@@ -3,11 +3,11 @@
   {
    "id": "hok",
    "name": "Honor of Kings",
-   "version": "1.1.0",
-   "size": 3245087,
-   "sha256": "ce9b6b1734e1dc263133d4173b2ad67d972aaa43fcf4e58f0be8a4ce3dbec533",
-   "heroes": 120,
-   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.1.0/pack-hok-1.1.0.zip"
+   "version": "1.2.0",
+   "size": 3277506,
+   "sha256": "9228b4aafc8316c0bf73699818c49d68e2aa72ee3385a87552426e236cfcbe69",
+   "heroes": 121,
+   "url": "https://github.com/Heroherohok/hero-wheel-packs/releases/download/pack-hok-1.2.0/pack-hok-1.2.0.zip"
   },
   {
    "id": "lol",
